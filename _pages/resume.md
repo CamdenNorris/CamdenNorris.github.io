@@ -7,6 +7,7 @@ author_profile: true
 <p>My background combines automotive engineering, robotics, mechanical design, leadership, and hands-on technical experience.</p>
 
 <div class="portfolio-buttons">
+
 <a class="portfolio-button primary"
 href="/assets/files/resume/camden-norris-resume.pdf"
 target="_blank">
@@ -18,6 +19,7 @@ href="/assets/files/resume/camden-norris-resume.pdf"
 download>
 Download Resume
 </a>
+
 </div>
 
 
@@ -60,16 +62,16 @@ Powertrain Division • 2025 – Present
 
 <div class="experience-card">
 
-<h3>Quadruped Robotics Research</h3>
+<h3>Gesture-Based Quadruped Robotics Research</h3>
 
 <div class="experience-meta">
-Clemson University • 2026 – Present
+Clemson University • DyCo AI Lab • 2026 – Present
 </div>
 
-<p>Developing a gesture-controlled quadruped robotics system using Python, computer vision, hand tracking, gesture recognition, speed controls, and dashboard development.</p>
+<p>Developing a gesture-based human-robot interaction system for a Unitree Go2 using Python, MediaPipe hand tracking, gesture recognition, safety-aware command logic, simulation, a custom web dashboard, and physical robot control for remote inspection.</p>
 
 <div class="portfolio-buttons">
-<a class="portfolio-button primary" href="/projects/#go1-quadruped-robotics">View Robotics Project</a>
+<a class="portfolio-button primary" href="/projects/#go2-quadruped-robotics">View Robotics Research</a>
 </div>
 
 </div>
@@ -113,10 +115,14 @@ Games Associate • Summers 2023 – 2025
 <span class="skill-tag">Mechanical Design</span>
 <span class="skill-tag">CAD</span>
 <span class="skill-tag">Python</span>
+<span class="skill-tag">MediaPipe</span>
 <span class="skill-tag">Computer Vision</span>
 <span class="skill-tag">Hand Tracking</span>
 <span class="skill-tag">Gesture Recognition</span>
+<span class="skill-tag">Human-Robot Interaction</span>
 <span class="skill-tag">Dashboard Development</span>
+<span class="skill-tag">Robot Control</span>
+<span class="skill-tag">Simulation</span>
 <span class="skill-tag">Git</span>
 <span class="skill-tag">GitHub</span>
 <span class="skill-tag">Automotive Engineering</span>
