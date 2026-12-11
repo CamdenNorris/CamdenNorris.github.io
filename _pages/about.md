@@ -18,7 +18,7 @@ Automotive Engineering • Robotics • Mechanical Design
 
 <p>I am an Automotive Engineering student at Clemson University with an Engineering Leadership minor. My interests include robotics, automotive systems, mechanical design, computer vision, and intelligent machines.</p>
 
-<p>My work includes quadruped robotics research, Clemson Formula SAE Powertrain, mechanical CAD and simulation, gesture-controlled robotics, and dashboard development.</p>
+<p>My current work includes gesture-based human-robot interaction with a Unitree Go2 quadruped, Clemson Formula SAE Powertrain, mechanical CAD and simulation, computer vision, and robotic inspection systems.</p>
 
 </div>
 
@@ -40,23 +40,23 @@ Automotive Engineering • Robotics • Mechanical Design
 
 <div class="project-media-wrapper">
 <img class="project-card-media"
-src="/assets/files/go1/go1-robot.jpg"
-alt="GO1 quadruped robot">
+src="/assets/images/go2/go2-research-poster.png"
+alt="Gesture-Based Safe Navigation and Human-Robot Interaction research poster">
 </div>
 
 <div class="project-card-content">
 
-<h3>GO1 Quadruped Robotics</h3>
+<h3>Gesture-Based Go2 Robotics Research</h3>
 
 <div class="project-tags">
-Python • Computer Vision • Gesture Recognition • Dashboard Development
+Python • MediaPipe • Computer Vision • Dashboard • Robot Control
 </div>
 
-<p>Developing a gesture-controlled quadruped robotics system using computer vision and hand tracking, along with a dashboard for monitoring robot status, recognized gestures, system feedback, and control functions.</p>
+<p>Developing a gesture-based human-robot interaction system for a Unitree Go2 quadruped that combines real-time hand tracking, safety-aware command logic, simulation, a custom web dashboard, and physical robot control for remote inspection tasks.</p>
 
 <div class="portfolio-buttons">
 <a class="portfolio-button primary"
-href="/projects/#go1-quadruped-robotics">
+href="/projects/#go2-quadruped-robotics">
 View Project
 </a>
 </div>
@@ -134,9 +134,12 @@ View Project
 <div class="skill-list">
 <span class="skill-tag">SolidWorks</span>
 <span class="skill-tag">Python</span>
+<span class="skill-tag">MediaPipe</span>
 <span class="skill-tag">Computer Vision</span>
 <span class="skill-tag">Gesture Recognition</span>
+<span class="skill-tag">Human-Robot Interaction</span>
 <span class="skill-tag">Dashboard Development</span>
+<span class="skill-tag">Robot Control</span>
 <span class="skill-tag">Git</span>
 <span class="skill-tag">GitHub</span>
 <span class="skill-tag">Mechanical Design</span>
@@ -148,7 +151,7 @@ View Project
 
 <h2>Current Focus</h2>
 
-<p>I am continuing to develop experience across automotive engineering, robotics, mechanical design, computer vision, and intelligent systems. My current work includes improving gesture-based robot control, developing a monitoring dashboard for the robotics system, and contributing to Clemson Formula SAE.</p>
+<p>I am continuing to develop experience across automotive engineering, robotics, mechanical design, computer vision, and intelligent systems. My current research focuses on gesture-based control and safe human-robot interaction for a Unitree Go2, including physical robot control, dashboard development, simulation, and remote inspection applications.</p>
 
 <div class="portfolio-buttons">
 <a class="portfolio-button primary" href="/projects/">Explore My Work</a>
