@@ -36,26 +36,27 @@ Powertrain Division • 2025 – Present
 
 <div class="experience-card">
 
-<h3>Quadruped Robotics Research</h3>
+<h3>Gesture-Based Quadruped Robotics Research</h3>
 
 <div class="experience-meta">
-Clemson University • 2026 – Present
+Clemson University • DyCo AI Lab • 2026 – Present
 </div>
 
-<p>Developing a gesture-controlled quadruped robotics system using computer vision, hand tracking, real-time command recognition, and dashboard development.</p>
+<p>Developing a gesture-based human-robot interaction system for a Unitree Go2 quadruped designed for safe navigation and remote inspection applications.</p>
 
 <ul>
-<li>Python-based robotics development</li>
-<li>Real-time webcam hand detection and tracking</li>
-<li>Gesture classification for movement commands</li>
-<li>Gesture-based speed control</li>
-<li>Improved recognition between similar commands</li>
-<li>Dashboard development for robot status and system feedback</li>
-<li>Git and GitHub based collaborative development</li>
+<li>Developed real-time hand tracking using MediaPipe landmarks</li>
+<li>Implemented an eight-command gesture vocabulary for robot control</li>
+<li>Integrated gesture commands with simulation and physical Unitree Go2 operation</li>
+<li>Developed safety logic including invalid-gesture stopping, speed limits, and command cooldowns</li>
+<li>Built and integrated a custom web dashboard for robot feedback and control</li>
+<li>Used a local motion map for simulation and command visualization</li>
+<li>Demonstrated physical gesture control while directing the Go2 toward a pressure gauge for visual inspection</li>
+<li>Used Git and GitHub for collaborative development and version control</li>
 </ul>
 
 <div class="portfolio-buttons">
-<a class="portfolio-button primary" href="/projects/#go1-quadruped-robotics">View Project</a>
+<a class="portfolio-button primary" href="/projects/#go2-quadruped-robotics">View Research Project</a>
 </div>
 
 </div>
