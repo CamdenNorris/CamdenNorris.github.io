@@ -9,71 +9,140 @@ author_profile: true
 <hr>
 
 
+<a id="go2-quadruped-robotics"></a>
 <a id="go1-quadruped-robotics"></a>
 
-<h2>GO1 Quadruped Robotics</h2>
+<h2>Gesture-Based Safe Navigation and Human-Robot Interaction for a Quadruped Robot</h2>
 
 <div class="project-tags project-tags-detail">
-Python • Computer Vision • Hand Tracking • Gesture Recognition • Dashboard Development • Git/GitHub
+Unitree Go2 • Python • MediaPipe • Computer Vision • Human-Robot Interaction • Dashboard Development • Robot Control
 </div>
 
-<img class="project-detail-image go1-project-image"
-src="/assets/files/go1/go1-robot.jpg"
-alt="GO1 quadruped robot">
+<img class="project-detail-image"
+src="/assets/images/go2/go2-research-poster.png"
+alt="Gesture-Based Safe Navigation and Human-Robot Interaction research poster">
 
 
 <h3>Overview</h3>
 
-<p>I am working on a quadruped robotics project focused on developing an intuitive way to interact with and control the robot using computer vision and hand gestures.</p>
+<p>Hazardous and remote environments can make direct inspection difficult or unsafe for human operators. This research investigates how gesture-based human-robot interaction can provide an intuitive method for controlling a Unitree Go2 quadruped during remote inspection and navigation tasks.</p>
 
-<p>The system uses real-time hand tracking and gesture recognition to translate intentional hand movements into robot commands. The project has progressed from early simulation and perception testing toward a gesture-focused control system with real-time system feedback.</p>
+<p>A webcam captures the operator's hand gestures, MediaPipe extracts hand landmarks, and a gesture classifier converts those landmarks into validated robot commands. The system integrates local simulation, a custom web dashboard, safety-aware command logic, and physical Go2 control.</p>
 
 
-<h3>Current Development</h3>
+<h3>System Architecture</h3>
+
+<p>The gesture-to-robot pipeline connects perception, command classification, safety logic, and multiple robot interfaces.</p>
 
 <ul>
-<li>Real-time webcam-based hand detection and tracking</li>
-<li>Gesture-based robot movement commands</li>
-<li>Gesture-based speed control</li>
-<li>Improving recognition between similar hand gestures</li>
-<li>Reducing unintended or incorrect gesture classifications</li>
-<li>Using hand gestures as the primary user control input</li>
-<li>Connecting validated gestures to robot control functions</li>
-<li>Testing recognition across different hand positions and environments</li>
-<li>Developing a dashboard for robot monitoring and system feedback</li>
-<li>Using Git and GitHub for collaborative development and version control</li>
+<li>Webcam captures the operator's hand movements</li>
+<li>MediaPipe identifies real-time hand landmarks</li>
+<li>A gesture classifier recognizes the intended command</li>
+<li>Command logic filters and validates the gesture</li>
+<li>Validated commands are sent to the local motion map, web dashboard, or physical Unitree Go2</li>
 </ul>
 
 
-<h3>Dashboard Development</h3>
+<h3>Gesture Vocabulary</h3>
 
-<p>I am developing a dashboard to serve as a centralized interface for the robotics system. The dashboard makes it easier to monitor what the perception system is detecting and how the robot is responding in real time.</p>
+<p>The system uses an eight-command gesture vocabulary designed for intuitive operation and reliable recognition:</p>
 
-<p>The dashboard is being developed to display information such as robot status, recognized gestures, system feedback, and relevant control functions. This provides a visual connection between the perception system and robot behavior while also making testing and troubleshooting easier.</p>
+<div class="skill-list">
+<span class="skill-tag">Stop</span>
+<span class="skill-tag">Forward</span>
+<span class="skill-tag">Backward</span>
+<span class="skill-tag">Left</span>
+<span class="skill-tag">Right</span>
+<span class="skill-tag">Speed Up</span>
+<span class="skill-tag">Speed Down</span>
+<span class="skill-tag">Jump</span>
+</div>
+
+<p>Gestures were tuned to improve recognition reliability while reducing unintended commands during operation.</p>
 
 
-<h3>Project Goal</h3>
+<h3>Safety and Control Logic</h3>
 
-<p>The goal is to create a reliable and intuitive human-robot interaction system where hand gestures can control the robot without relying on traditional keyboard controls, while the dashboard provides clear feedback about system behavior.</p>
+<ul>
+<li>Stop the robot when no valid gesture is detected</li>
+<li>Keep robot speed within defined limits</li>
+<li>Continuously filter gesture inputs before issuing commands</li>
+<li>Use cooldown logic to prevent repeated jump commands</li>
+<li>Test commands in simulation before physical operation</li>
+<li>Allow gesture control to be enabled or disabled through the dashboard</li>
+</ul>
 
 
-<h3>Demo</h3>
+<h3>Local Simulation and Motion Map</h3>
+
+<p>Before physical implementation, gesture commands can be evaluated through a local simulation and motion-map interface. This provides immediate visual feedback about the recognized gesture, active command, robot position, and motion response.</p>
+
+
+<h3>Dashboard and Robot Interface</h3>
+
+<p>A custom web dashboard serves as a centralized interface for monitoring and operating the robotics system. It brings together robot feedback, gesture recognition, camera information, sensor visualization, and control functions in a single interface.</p>
+
+<p>The dashboard also provides the operator with direct feedback about recognized gestures and robot behavior, helping create a closed-loop human-robot control system.</p>
+
+
+<h3>Physical Implementation</h3>
+
+<p>The gesture-control framework was extended from simulation to the physical Unitree Go2. Using hand gesture commands, the operator directed the robot toward a pressure gauge for visual inspection.</p>
+
+<p>This demonstration shows the system's potential for remote monitoring and inspection in industrial or hazardous environments while reducing the need to place personnel directly in potentially dangerous areas.</p>
+
+
+<h3>Physical Robot Demo</h3>
 
 <video class="project-video" controls preload="metadata">
-<source src="/assets/files/go1/go1-demo-web.mp4" type="video/mp4">
+<source src="/assets/files/go2/go2-physical-demo-web.mp4" type="video/mp4">
 Your browser does not support embedded video.
 </video>
+
+
+<h3>Research Team</h3>
+
+<img class="project-detail-image"
+src="/assets/images/go2/go2-team.jpg"
+alt="Quadruped robotics research team with Unitree Go2 and research poster">
+
+<p><strong>Researchers:</strong> Camden Norris, John Mower, and Ethan Wilkinson</p>
+
+<p><strong>Project Lead:</strong> Dr. Sriram Krishnamoorthy</p>
+
+<p><strong>Advisor:</strong> Dr. Umesh Vaidya</p>
+
+
+<h3>Results</h3>
+
+<p>The gesture-based control system demonstrated reliable gesture recognition and responsive robot motion across simulation, dashboard, and physical robot testing. The project demonstrated a closed-loop control framework in which operator gestures are translated into validated commands while the interface provides continuous feedback about system behavior.</p>
+
+
+<h3>Future Work</h3>
+
+<ul>
+<li>Autonomous mapping using SLAM</li>
+<li>Improved gesture recognition under varying lighting and environmental conditions</li>
+<li>Greater robustness during real-world inspection tasks</li>
+<li>Autonomous assistance for goal-reaching and inspection</li>
+<li>Expanded perception and navigation capabilities</li>
+</ul>
 
 
 <h3>Technical Focus</h3>
 
 <div class="skill-list">
+<span class="skill-tag">Unitree Go2</span>
 <span class="skill-tag">Python</span>
+<span class="skill-tag">MediaPipe</span>
 <span class="skill-tag">Computer Vision</span>
 <span class="skill-tag">Hand Tracking</span>
 <span class="skill-tag">Gesture Recognition</span>
-<span class="skill-tag">Dashboard Development</span>
+<span class="skill-tag">Human-Robot Interaction</span>
+<span class="skill-tag">Web Dashboard</span>
+<span class="skill-tag">Simulation</span>
 <span class="skill-tag">Robot Control</span>
+<span class="skill-tag">Safety Logic</span>
 <span class="skill-tag">Git</span>
 <span class="skill-tag">GitHub</span>
 </div>
