@@ -8,7 +8,6 @@ author_profile: true
 
 <hr>
 
-
 <a id="go2-quadruped-robotics"></a>
 <a id="go1-quadruped-robotics"></a>
 
@@ -23,7 +22,7 @@ src="/assets/images/go2/go2-research-poster.png"
 alt="Gesture-Based Safe Navigation and Human-Robot Interaction research poster">
 
 
-<h3>Overview</h3>
+<h3>Research Overview</h3>
 
 <p>Hazardous and remote environments can make direct inspection difficult or unsafe for human operators. This research investigates how gesture-based human-robot interaction can provide an intuitive method for controlling a Unitree Go2 quadruped during remote inspection and navigation tasks.</p>
 
@@ -32,20 +31,20 @@ alt="Gesture-Based Safe Navigation and Human-Robot Interaction research poster">
 
 <h3>System Architecture</h3>
 
-<p>The gesture-to-robot pipeline connects perception, command classification, safety logic, and multiple robot interfaces.</p>
+<p>The gesture-to-robot pipeline connects computer vision, command classification, safety logic, and physical robot operation.</p>
 
 <ul>
 <li>Webcam captures the operator's hand movements</li>
 <li>MediaPipe identifies real-time hand landmarks</li>
 <li>A gesture classifier recognizes the intended command</li>
-<li>Command logic filters and validates the gesture</li>
+<li>Command logic filters and validates gesture inputs</li>
 <li>Validated commands are sent to the local motion map, web dashboard, or physical Unitree Go2</li>
 </ul>
 
 
 <h3>Gesture Vocabulary</h3>
 
-<p>The system uses an eight-command gesture vocabulary designed for intuitive operation and reliable recognition:</p>
+<p>The system uses an eight-command gesture vocabulary designed for intuitive operation and reliable recognition.</p>
 
 <div class="skill-list">
 <span class="skill-tag">Stop</span>
@@ -64,47 +63,73 @@ alt="Gesture-Based Safe Navigation and Human-Robot Interaction research poster">
 <h3>Safety and Control Logic</h3>
 
 <ul>
-<li>Stop the robot when no valid gesture is detected</li>
-<li>Keep robot speed within defined limits</li>
+<li>Automatically stop the robot when no valid gesture is detected</li>
+<li>Maintain robot speed within defined limits</li>
 <li>Continuously filter gesture inputs before issuing commands</li>
-<li>Use cooldown logic to prevent repeated jump commands</li>
-<li>Test commands in simulation before physical operation</li>
-<li>Allow gesture control to be enabled or disabled through the dashboard</li>
+<li>Implement cooldown logic to prevent repeated jump commands</li>
+<li>Evaluate commands in simulation before physical operation</li>
+<li>Enable or disable gesture control through the dashboard</li>
 </ul>
 
 
 <h3>Local Simulation and Motion Map</h3>
 
-<p>Before physical implementation, gesture commands can be evaluated through a local simulation and motion-map interface. This provides immediate visual feedback about the recognized gesture, active command, robot position, and motion response.</p>
+<p>Before physical implementation, gesture commands can be evaluated through a local simulation and motion-map interface. This provides immediate visual feedback about the recognized gesture, active command, estimated robot position, and motion response.</p>
+
+<p>The simulation environment supports gesture testing and refinement before commands are transmitted to the physical robot.</p>
 
 
 <h3>Dashboard and Robot Interface</h3>
 
-<p>A custom web dashboard serves as a centralized interface for monitoring and operating the robotics system. It brings together robot feedback, gesture recognition, camera information, sensor visualization, and control functions in a single interface.</p>
+<p>A custom web dashboard was developed to serve as a centralized interface for monitoring and operating the robotics system. The dashboard integrates robot feedback, gesture recognition, camera information, environmental perception, and control functions into a single interface.</p>
 
-<p>The dashboard also provides the operator with direct feedback about recognized gestures and robot behavior, helping create a closed-loop human-robot control system.</p>
+<ul>
+<li>Real-time gesture recognition and command feedback</li>
+<li>Robot status and battery monitoring</li>
+<li>Camera and environmental visualization</li>
+<li>Gesture control activation and deactivation</li>
+<li>Robot movement and speed feedback</li>
+<li>Safety monitoring and operator override</li>
+</ul>
+
+<p>The dashboard provides continuous feedback between the operator and the robot, supporting a closed-loop human-robot control framework.</p>
 
 
 <h3>Physical Implementation</h3>
 
-<p>The gesture-control framework was extended from simulation to the physical Unitree Go2. Using hand gesture commands, the operator directed the robot toward a pressure gauge for visual inspection.</p>
+<p>The gesture-control framework was extended from simulation to the physical Unitree Go2. Using hand gesture commands and dashboard feedback, the operator navigated the robot through a simulated industrial environment toward a pressure gauge for visual inspection.</p>
 
-<p>This demonstration shows the system's potential for remote monitoring and inspection in industrial or hazardous environments while reducing the need to place personnel directly in potentially dangerous areas.</p>
+<p>This demonstration highlights the potential for remote monitoring and inspection in hazardous or difficult-to-access environments while reducing the need to expose personnel to potentially dangerous conditions.</p>
 
 
 <h3>Physical Robot Demo</h3>
 
-<video class="project-video" controls preload="metadata">
-<source src="/assets/files/go2/go2-physical-demo-web.mp4" type="video/mp4">
+<p>This video showcases the physical implementation of our gesture-based quadruped control system, demonstrating the integration of computer vision, gesture recognition, dashboard feedback, and robot operation.</p>
+
+<video class="project-video" controls playsinline preload="metadata">
+<source src="/assets/images/go2/go2-physical-demo-web.mp4" type="video/mp4">
 Your browser does not support embedded video.
 </video>
+
+<div class="portfolio-buttons">
+<a class="portfolio-button" href="/assets/images/go2/go2-physical-demo-web.mp4" target="_blank" rel="noopener noreferrer">Open Full Video</a>
+</div>
 
 
 <h3>Research Team</h3>
 
 <img class="project-detail-image"
 src="/assets/images/go2/go2-team.jpg"
-alt="Quadruped robotics research team with Unitree Go2 and research poster">
+alt="DyCo AI research team with Unitree Go2 and research poster"
+style="max-width:750px; height:auto; max-height:none; object-fit:contain; margin-left:auto; margin-right:auto;">
+
+<div class="experience-card">
+
+<h3>Dynamics, Control, Autonomy and Intelligence Lab</h3>
+
+<div class="experience-meta">
+Clemson University • DyCo AI Lab
+</div>
 
 <p><strong>Researchers:</strong> Camden Norris, John Mower, and Ethan Wilkinson</p>
 
@@ -112,21 +137,35 @@ alt="Quadruped robotics research team with Unitree Go2 and research poster">
 
 <p><strong>Advisor:</strong> Dr. Umesh Vaidya</p>
 
+</div>
 
-<h3>Results</h3>
 
-<p>The gesture-based control system demonstrated reliable gesture recognition and responsive robot motion across simulation, dashboard, and physical robot testing. The project demonstrated a closed-loop control framework in which operator gestures are translated into validated commands while the interface provides continuous feedback about system behavior.</p>
+<h3>Research Results</h3>
+
+<p>The gesture-based control system demonstrated reliable gesture recognition and responsive robot motion during simulation and physical robot testing. The team demonstrated a closed-loop control framework by navigating a maze and visually inspecting a pressure gauge in a simulated nuclear power plant environment.</p>
+
+<p>The project demonstrates how natural human gestures can be combined with robotic perception and real-time feedback to support remote inspection tasks.</p>
 
 
 <h3>Future Work</h3>
 
 <ul>
-<li>Autonomous mapping using SLAM</li>
-<li>Improved gesture recognition under varying lighting and environmental conditions</li>
-<li>Greater robustness during real-world inspection tasks</li>
-<li>Autonomous assistance for goal-reaching and inspection</li>
-<li>Expanded perception and navigation capabilities</li>
+<li>Autonomous environmental mapping using SLAM</li>
+<li>Improved gesture recognition under varying lighting conditions</li>
+<li>Greater robustness across different operating environments</li>
+<li>Autonomous assistance for goal-reaching and inspection tasks</li>
+<li>Expanded environmental perception and navigation capabilities</li>
 </ul>
+
+
+<h3>Research Poster</h3>
+
+<p>View the complete research poster for additional information about the system architecture, gesture vocabulary, dashboard, safety logic, and physical implementation.</p>
+
+<div class="portfolio-buttons">
+<a class="portfolio-button primary" href="/assets/images/go2/go2-research-poster.png" target="_blank" rel="noopener noreferrer">View Full Research Poster</a>
+<a class="portfolio-button" href="/assets/images/go2/go2-research-poster.png" download>Download Poster</a>
+</div>
 
 
 <h3>Technical Focus</h3>
@@ -143,6 +182,7 @@ alt="Quadruped robotics research team with Unitree Go2 and research poster">
 <span class="skill-tag">Simulation</span>
 <span class="skill-tag">Robot Control</span>
 <span class="skill-tag">Safety Logic</span>
+<span class="skill-tag">Environmental Perception</span>
 <span class="skill-tag">Git</span>
 <span class="skill-tag">GitHub</span>
 </div>
@@ -185,7 +225,7 @@ alt="SolidWorks mechanical hand mixer assembly">
 
 <h3>Assembly Demo</h3>
 
-<video class="project-video" controls preload="metadata">
+<video class="project-video" controls playsinline preload="metadata">
 <source src="/assets/files/hand-mixer/complete-assembly.mp4" type="video/mp4">
 Your browser does not support embedded video.
 </video>
