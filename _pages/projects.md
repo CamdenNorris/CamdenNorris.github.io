@@ -106,7 +106,11 @@ alt="Gesture-Based Safe Navigation and Human-Robot Interaction research poster">
 
 <p>This video showcases the physical implementation of our gesture-based quadruped control system, demonstrating the integration of computer vision, gesture recognition, dashboard feedback, and robot operation.</p>
 
-<video class="project-video" controls playsinline preload="metadata">
+<video class="project-video"
+       controls
+       playsinline
+       preload="metadata"
+       style="width:100%; max-width:400px; max-height:600px; height:auto; object-fit:contain; display:block; margin:20px auto;">
 <source src="/assets/images/go2/go2-physical-demo-web.mp4" type="video/mp4">
 Your browser does not support embedded video.
 </video>
