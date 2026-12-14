@@ -125,7 +125,7 @@ Your browser does not support embedded video.
 <img class="project-detail-image"
 src="/assets/images/go2/go2-team.jpg"
 alt="DyCo AI research team with Unitree Go2 and research poster"
-style="max-width:750px; height:auto; max-height:none; object-fit:contain; margin-left:auto; margin-right:auto;">
+style="max-width:750px; height:auto; max-height:750px; object-fit:contain; margin-left:auto; margin-right:auto;">
 
 <div class="experience-card">
 
