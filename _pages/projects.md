@@ -137,11 +137,22 @@ Your browser does not support embedded video.
 <a id="statpro-golf-dashboard"></a>
 <h2>StatPro | Real-Time Golf Analytics</h2>
 <div class="project-tags project-tags-detail">Python • Computer Vision • Data Analytics • GSPro • FlightScope Mevo Plus</div>
-<div class="experience-meta">Independent Software Development Project • In Development</div>
+<div class="experience-meta">Solo Personal Interest Project • Independently Developed by Camden Norris • In Development</div>
 
 <h3>Project Overview</h3>
-<p>StatPro is an independent golf analytics application designed to enhance the simulator experience by displaying player-specific shot data, round statistics, and live standings on a dedicated secondary screen. The project is being developed around a GSPro golf simulator and FlightScope Mevo Plus launch monitor.</p>
-<p>The motivation behind StatPro is to make performance data immediately accessible during play, rather than relying solely on statistics available after a round. The application brings player identification, real-time performance visualization, and personal records into one interface.</p>
+<p>StatPro is a solo personal interest project that I conceived and am independently developing to combine my interests in golf, engineering, computer vision, and software development. I am building the application around a GSPro golf simulator and FlightScope Mevo Plus launch monitor to turn simulator data into a more personalized, interactive, and competitive experience.</p>
+<p>My goal is to go beyond displaying statistics from a single shot or round. StatPro is designed to build an individualized performance profile for each golfer over time, allowing players to compare past and current results, recognize improvements, set personal goals, and compete with friends. Live feedback, personal records, achievements, and leaderboards make that progress more visible and rewarding.</p>
+
+<h3>Long-Term Performance and Individualized Player Profiles</h3>
+<p>The long-term vision for StatPro is to develop a persistent performance history for each golfer across practice sessions and completed rounds. By associating shot and round data with an individual profile, the system is designed to help players understand their strengths, identify areas for improvement, and evaluate their progress over time rather than focusing only on their most recent performance.</p>
+<ul>
+<li>Individual player profiles with historical shot and round statistics</li>
+<li>Performance comparisons across sessions, including distance, ball speed, and consistency</li>
+<li>Long-term trends in scoring, fairways hit, greens in regulation, and putting</li>
+<li>Personal bests, milestones, and achievements that reward improvement</li>
+<li>Friendly competition through leaderboards and individual performance comparisons</li>
+</ul>
+<p>The objective is to make the simulator experience more fun and competitive for golfers of different skill levels while providing meaningful feedback that supports individual improvement. Persistent history and more detailed trend analysis remain areas of ongoing development and testing.</p>
 
 <h3>Live Dashboard</h3>
 <p>The current on-course display presents the identified golfer, score relative to par, shot metrics, and round statistics in a large-format interface designed to be readable from the hitting area.</p>
@@ -175,10 +186,11 @@ Your browser does not support embedded video.
 <p>A key development objective is to use camera-based player recognition to associate shot data with the correct golfer. The player display shows the identified golfer and their profile image. Ongoing testing focuses on reliable automatic recognition and correct player attribution as golfers alternate shots.</p>
 
 <h3>System Integration and Development</h3>
-<p>The system is designed around a passive, read-only monitoring approach to minimize interference with the existing GSPro and launch monitor connection. Development involves identifying usable simulator data, linking it to the active golfer, organizing individual shot and round metrics, and presenting the results through a separate display.</p>
+<p>I am responsible for the project from initial concept through software development, interface design, system integration, and testing. I chose a passive, read-only monitoring approach to minimize interference with the existing GSPro and launch monitor connection. Development involves identifying usable simulator data, processing it, linking it to the active golfer, and organizing individual shot and round metrics for both immediate feedback and long-term performance analysis.</p>
+<p>Building StatPro independently gives me practical experience in Python programming, computer vision, data processing, user interface design, and integration with existing hardware and software. The project also requires debugging, testing data accuracy, and refining the interface based on real simulator use.</p>
 <div class="experience-card">
 <h3>Development Workflow</h3>
-<p>Simulator and launch monitor data → data monitoring and processing → player attribution → shot and round statistics → live dashboard and leaderboard.</p>
+<p>Simulator and launch monitor data → data monitoring and processing → player attribution → individual shot and round statistics → live dashboard and leaderboard → long-term player history (in development).</p>
 </div>
 
 <h3>Current Progress</h3>
@@ -189,8 +201,8 @@ Your browser does not support embedded video.
 <ul>
 <li>Improve automatic player recognition and shot attribution</li>
 <li>Refine practice range and on-course mode detection</li>
-<li>Expand persistent player profiles and lifetime performance analytics</li>
-<li>Expand achievement and personal record tracking</li>
+<li>Develop and validate persistent player profiles, historical comparisons, and lifetime performance trends</li>
+<li>Expand achievements, personal records, and competitive performance comparisons</li>
 <li>Validate round statistics and data handling across additional simulator sessions</li>
 </ul>
 
