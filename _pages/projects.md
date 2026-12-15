@@ -140,7 +140,7 @@ Your browser does not support embedded video.
 <div class="experience-meta">Solo Personal Interest Project • Independently Developed by Camden Norris • In Development</div>
 
 <h3>Project Overview</h3>
-<p>StatPro is a solo personal interest project that I conceived and am independently developing to combine my interests in golf, engineering, computer vision, and software development. I am building the application around a GSPro golf simulator and FlightScope Mevo Plus launch monitor to turn simulator data into a more personalized, interactive, and competitive experience.</p>
+<p>StatPro is a solo personal interest project that I created and am independently developing to combine my interests in golf, engineering, computer vision, and software development. I am building the application around a GSPro golf simulator and FlightScope Mevo Plus launch monitor to turn simulator data into a more personalized, interactive, and competitive experience.</p>
 <p>My goal is to go beyond displaying statistics from a single shot or round. StatPro is designed to build an individualized performance profile for each golfer over time, allowing players to compare past and current results, recognize improvements, set personal goals, and compete with friends. Live feedback, personal records, achievements, and leaderboards make that progress more visible and rewarding.</p>
 
 <h3>Long-Term Performance and Individualized Player Profiles</h3>
