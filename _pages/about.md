@@ -7,130 +7,81 @@ redirect_from:
 ---
 
 <div class="portfolio-hero">
-
 <h1>Camden Norris</h1>
-
-<div class="portfolio-subtitle">
-Automotive Engineering • Robotics • Mechanical Design
-</div>
-
+<div class="portfolio-subtitle">Automotive Engineering • Robotics • Mechanical Design</div>
 <div class="portfolio-intro">
-
 <p>I am an Automotive Engineering student at Clemson University with an Engineering Leadership minor. My interests include robotics, automotive systems, mechanical design, computer vision, and intelligent machines.</p>
-
-<p>My current work includes gesture-based human-robot interaction with a Unitree Go2 quadruped, Clemson Formula SAE Powertrain, mechanical CAD and simulation, computer vision, and robotic inspection systems.</p>
-
+<p>My current work includes gesture-based human-robot interaction with a Unitree Go2 quadruped, StatPro golf analytics software, Clemson Formula SAE Powertrain, mechanical CAD and simulation, and robotic inspection systems.</p>
 </div>
-
 <div class="portfolio-buttons">
 <a class="portfolio-button primary" href="/projects/">View Projects</a>
 <a class="portfolio-button" href="/resume/">Resume</a>
-<a class="portfolio-button" href="https://github.com/CamdenNorris" target="_blank">GitHub</a>
+<a class="portfolio-button" href="https://github.com/CamdenNorris" target="_blank" rel="noopener noreferrer">GitHub</a>
 </div>
-
 </div>
-
 
 <h2>Featured Projects</h2>
-
 <div class="project-grid">
 
-
 <div class="project-card project-card-horizontal">
-
 <div class="project-media-wrapper">
-<img class="project-card-media"
-src="/assets/images/go2/go2-research-poster.png"
-alt="Gesture-Based Safe Navigation and Human-Robot Interaction research poster">
+<img class="project-card-media" src="/assets/images/go2/go2-research-poster.png" alt="Gesture-Based Safe Navigation and Human-Robot Interaction research poster">
 </div>
-
 <div class="project-card-content">
-
 <h3>Gesture-Based Go2 Robotics Research</h3>
-
-<div class="project-tags">
-Python • MediaPipe • Computer Vision • Dashboard • Robot Control
-</div>
-
+<div class="project-tags">Python • MediaPipe • Computer Vision • Dashboard • Robot Control</div>
 <p>Developing a gesture-based human-robot interaction system for a Unitree Go2 quadruped that combines real-time hand tracking, safety-aware command logic, simulation, a custom web dashboard, and physical robot control for remote inspection tasks.</p>
-
 <div class="portfolio-buttons">
-<a class="portfolio-button primary"
-href="/projects/#go2-quadruped-robotics">
-View Project
-</a>
+<a class="portfolio-button primary" href="/projects/#go2-quadruped-robotics">View Project</a>
 </div>
-
 </div>
-
 </div>
-
 
 <div class="project-card project-card-horizontal">
-
 <div class="project-media-wrapper">
-<img class="project-card-media"
-src="/assets/images/hand-mixer/complete-assembly.jpg"
-alt="SolidWorks mechanical hand mixer assembly">
+<img class="project-card-media" src="/assets/images/statpro/statpro-dashboard.jpg" alt="StatPro live golf analytics dashboard running on a simulator display" style="object-position:50% 47%;">
+</div>
+<div class="project-card-content">
+<h3>StatPro | Real-Time Golf Analytics</h3>
+<div class="project-tags">Python • Computer Vision • Data Analytics • Simulator Integration</div>
+<p>Developing an independent golf analytics application that brings player identification, live shot statistics, round performance, leaderboards, and personal records into a dedicated display for a GSPro and FlightScope Mevo Plus simulator setup.</p>
+<div class="portfolio-buttons">
+<a class="portfolio-button primary" href="/projects/#statpro-golf-dashboard">View Project</a>
+</div>
+</div>
 </div>
 
+<div class="project-card project-card-horizontal">
+<div class="project-media-wrapper">
+<img class="project-card-media" src="/assets/images/hand-mixer/complete-assembly.jpg" alt="SolidWorks mechanical hand mixer assembly">
+</div>
 <div class="project-card-content">
-
 <h3>Mechanical Hand Mixer</h3>
-
-<div class="project-tags">
-SolidWorks • CAD • Simulation • Mechanical Design
-</div>
-
+<div class="project-tags">SolidWorks • CAD • Simulation • Mechanical Design</div>
 <p>Designed and assembled a multi-component mechanical hand mixer in SolidWorks, including custom components, engineering drawings, material selection, mechanical motion, and structural analysis.</p>
-
 <div class="portfolio-buttons">
-<a class="portfolio-button primary"
-href="/projects/#mechanical-hand-mixer">
-View Project
-</a>
+<a class="portfolio-button primary" href="/projects/#mechanical-hand-mixer">View Project</a>
 </div>
-
 </div>
-
 </div>
-
 
 <div class="project-card project-card-horizontal">
-
 <div class="project-media-wrapper">
-<img class="project-card-media"
-src="/assets/images/formula-sae/clemson-paw.jpg"
-alt="Clemson Formula SAE">
+<img class="project-card-media" src="/assets/images/formula-sae/clemson-paw.jpg" alt="Clemson Formula SAE">
 </div>
-
 <div class="project-card-content">
-
 <h3>Clemson Formula SAE</h3>
-
-<div class="project-tags">
-Automotive Engineering • Powertrain • Mechanical Design
-</div>
-
+<div class="project-tags">Automotive Engineering • Powertrain • Mechanical Design</div>
 <p>Member of Clemson Formula SAE's Powertrain Division, gaining hands-on experience with automotive systems, mechanical design, vehicle development, and collaborative engineering problem solving.</p>
-
 <div class="portfolio-buttons">
-<a class="portfolio-button primary"
-href="/projects/#clemson-formula-sae">
-View Project
-</a>
+<a class="portfolio-button primary" href="/projects/#clemson-formula-sae">View Project</a>
+</div>
+</div>
 </div>
 
 </div>
-
-</div>
-
-
-</div>
-
 
 <h2>Technical Skills</h2>
-
 <div class="skill-list">
 <span class="skill-tag">SolidWorks</span>
 <span class="skill-tag">Python</span>
@@ -139,6 +90,8 @@ View Project
 <span class="skill-tag">Gesture Recognition</span>
 <span class="skill-tag">Human-Robot Interaction</span>
 <span class="skill-tag">Dashboard Development</span>
+<span class="skill-tag">Data Analytics</span>
+<span class="skill-tag">Data Visualization</span>
 <span class="skill-tag">Robot Control</span>
 <span class="skill-tag">Git</span>
 <span class="skill-tag">GitHub</span>
@@ -148,11 +101,8 @@ View Project
 <span class="skill-tag">Automotive Engineering</span>
 </div>
 
-
 <h2>Current Focus</h2>
-
-<p>I am continuing to develop experience across automotive engineering, robotics, mechanical design, computer vision, and intelligent systems. My current research focuses on gesture-based control and safe human-robot interaction for a Unitree Go2, including physical robot control, dashboard development, simulation, and remote inspection applications.</p>
-
+<p>I am continuing to develop experience across automotive engineering, robotics, mechanical design, computer vision, and intelligent systems. My current research focuses on gesture-based control and safe human-robot interaction for a Unitree Go2. I am also independently developing StatPro, a golf analytics application that combines simulator data, player identification, and real-time performance visualization.</p>
 <div class="portfolio-buttons">
 <a class="portfolio-button primary" href="/projects/">Explore My Work</a>
 <a class="portfolio-button" href="/experience/">Experience</a>
