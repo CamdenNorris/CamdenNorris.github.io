@@ -44,7 +44,7 @@ redirect_from:
 <div class="project-card-content">
 <h3>StatPro | Real-Time Golf Analytics</h3>
 <div class="project-tags">Python • Computer Vision • Data Analytics • Simulator Integration</div>
-<p>Developing an independent golf analytics application that brings player identification, live shot statistics, round performance, leaderboards, and personal records into a dedicated display for a GSPro and FlightScope Mevo Plus simulator setup.</p>
+<p>Conceived and independently developing StatPro as a personal interest project that combines computer vision, simulator data, and real-time dashboards to build individualized golfer profiles. The application is designed to track long-term performance, compare progress across sessions, and make simulator golf more engaging and competitive through leaderboards, achievements, and personal records.</p>
 <div class="portfolio-buttons">
 <a class="portfolio-button primary" href="/projects/#statpro-golf-dashboard">View Project</a>
 </div>
@@ -102,7 +102,7 @@ redirect_from:
 </div>
 
 <h2>Current Focus</h2>
-<p>I am continuing to develop experience across automotive engineering, robotics, mechanical design, computer vision, and intelligent systems. My current research focuses on gesture-based control and safe human-robot interaction for a Unitree Go2. I am also independently developing StatPro, a golf analytics application that combines simulator data, player identification, and real-time performance visualization.</p>
+<p>I am continuing to develop experience across automotive engineering, robotics, mechanical design, computer vision, and intelligent systems. My current research focuses on gesture-based control and safe human-robot interaction for a Unitree Go2. I am also developing StatPro as a solo personal interest project, combining simulator integration, computer vision, and data analytics to help golfers track long-term progress and enjoy a more personalized, competitive experience.</p>
 <div class="portfolio-buttons">
 <a class="portfolio-button primary" href="/projects/">Explore My Work</a>
 <a class="portfolio-button" href="/experience/">Experience</a>
